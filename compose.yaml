@@ -1,0 +1,10 @@
+services:
+  job2af-api:
+    image: job2af-api:latest
+    container_name: job2af-api
+    ports:
+      - "4002:8080"
+    volumes:
+      - job2af-api-data:/app/data
+volumes:
+  job2af-api-data:
